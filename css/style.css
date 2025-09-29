@@ -1,0 +1,61 @@
+@import url("reset.css");
+
+@import url("fonts.css");
+
+.MainText {
+  font-family: Lato, sans-serif;
+  font-weight: 900;
+  text-align: center;
+  font-size: 32px;
+}
+
+.mainbody {
+  width: 1240px;
+}
+
+
+.MainBox {
+  height: 540px;
+  width: 1080px;
+  margin-top: 72px;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+.MainStructure {
+  text-align: center;
+  display: inline-block;
+  width: 348px;
+}
+
+
+.line1 {
+  width: 1080px;
+  height: 236px;
+  margin-bottom: 68px;
+}
+
+
+.text1 {
+  font-family: Lato, sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.text2 {
+  font-family: Lato, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  width: 348px;
+  height: 80px;
+  text-align: center;
+}
+
+img {
+  margin-bottom: 24px;
+  width: 60px;
+  height: 60px;
+}
